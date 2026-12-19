@@ -1,0 +1,28 @@
+{
+  "config_path": "configs\\v1.yaml",
+  "run_name": "molopt-rl-ppo",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "model_path": "trio://run_9ckjcgbsthfw/sampler_weights/v1",
+  "mode": "tool-use",
+  "test_data": "data\\v1\\test.jsonl",
+  "best_of_k": 1,
+  "temperature": 0.2,
+  "max_tool_calls": 4,
+  "max_trajectory_tokens": 6144,
+  "pocket_feedback": false,
+  "unique_test_scaffolds": 30,
+  "metrics": {
+    "num_tasks": 40.0,
+    "mean_reward": 0.2137098,
+    "format_valid_rate": 0.55,
+    "smiles_valid_rate": 0.55,
+    "strict_success_rate": 0.25,
+    "mean_qed": 0.8025409090909092,
+    "mean_delta_qed": 0.2913363636363636,
+    "mean_tanimoto": 0.4827045454545455,
+    "mean_sa_score": 2.3113772727272726,
+    "mean_tool_calls": 2.75,
+    "mean_turns": 3.75,
+    "truncated_rate": 0.175
+  }
+}

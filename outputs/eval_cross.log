@@ -1,0 +1,34 @@
+Loaded 40 evaluation tasks from data\test_shipped_backup.jsonl (best_of_k=1, temperature=0.2)
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Evaluating molopt-rl-ppo-on-shipped-test:   0%|          | 0/40 [00:00<?, ?mol/s]Evaluating molopt-rl-ppo-on-shipped-test:   2%|▎         | 1/40 [00:20<13:37, 20.97s/mol]Evaluating molopt-rl-ppo-on-shipped-test:   5%|▌         | 2/40 [00:30<09:11, 14.51s/mol]Evaluating molopt-rl-ppo-on-shipped-test:   8%|▊         | 3/40 [00:31<05:04,  8.23s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  10%|█         | 4/40 [00:32<03:15,  5.44s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  12%|█▎        | 5/40 [00:37<03:02,  5.22s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  15%|█▌        | 6/40 [00:41<02:41,  4.76s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  18%|█▊        | 7/40 [00:43<02:10,  3.96s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  22%|██▎       | 9/40 [00:46<01:21,  2.62s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  25%|██▌       | 10/40 [00:50<01:34,  3.14s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  30%|███       | 12/40 [00:53<01:08,  2.46s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  32%|███▎      | 13/40 [00:55<01:01,  2.29s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  35%|███▌      | 14/40 [00:59<01:11,  2.76s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  38%|███▊      | 15/40 [01:00<00:56,  2.27s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  40%|████      | 16/40 [01:03<00:57,  2.40s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  42%|████▎     | 17/40 [01:04<00:47,  2.08s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  45%|████▌     | 18/40 [01:07<00:47,  2.17s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  48%|████▊     | 19/40 [01:07<00:34,  1.64s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  50%|█████     | 20/40 [01:08<00:27,  1.40s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  55%|█████▌    | 22/40 [01:08<00:16,  1.10mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  57%|█████▊    | 23/40 [01:10<00:17,  1.04s/mol]Evaluating molopt-rl-ppo-on-shipped-test:  60%|██████    | 24/40 [01:10<00:13,  1.16mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  62%|██████▎   | 25/40 [01:11<00:10,  1.38mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  65%|██████▌   | 26/40 [01:11<00:07,  1.80mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  70%|███████   | 28/40 [01:12<00:06,  1.88mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  72%|███████▎  | 29/40 [01:12<00:06,  1.79mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  75%|███████▌  | 30/40 [01:13<00:04,  2.08mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  78%|███████▊  | 31/40 [01:13<00:03,  2.40mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  80%|████████  | 32/40 [01:13<00:03,  2.66mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  82%|████████▎ | 33/40 [01:14<00:03,  1.78mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  85%|████████▌ | 34/40 [01:15<00:03,  1.51mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  88%|████████▊ | 35/40 [01:16<00:02,  1.69mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  92%|█████████▎| 37/40 [01:18<00:02,  1.01mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  95%|█████████▌| 38/40 [01:19<00:01,  1.23mol/s]Evaluating molopt-rl-ppo-on-shipped-test:  98%|█████████▊| 39/40 [01:20<00:00,  1.14mol/s]Evaluating molopt-rl-ppo-on-shipped-test: 100%|██████████| 40/40 [01:20<00:00,  1.38mol/s]Evaluating molopt-rl-ppo-on-shipped-test: 100%|██████████| 40/40 [01:20<00:00,  2.01s/mol]
+
+=== Evaluation Summary ===
+{
+  "config_path": "configs\\v1.yaml",
+  "run_name": "molopt-rl-ppo-on-shipped-test",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "model_path": "trio://run_9ckjcgbsthfw/sampler_weights/v1",
+  "mode": "tool-use",
+  "test_data": "data\\test_shipped_backup.jsonl",
+  "best_of_k": 1,
+  "temperature": 0.2,
+  "max_tool_calls": 4,
+  "max_trajectory_tokens": 6144,
+  "pocket_feedback": false,
+  "unique_test_scaffolds": 0,
+  "metrics": {
+    "num_tasks": 40.0,
+    "mean_reward": 0.154897,
+    "format_valid_rate": 0.55,
+    "smiles_valid_rate": 0.55,
+    "strict_success_rate": 0.2,
+    "mean_qed": 0.743059090909091,
+    "mean_delta_qed": 0.2589090909090909,
+    "mean_tanimoto": 0.4176545454545455,
+    "mean_sa_score": 2.5335954545454547,
+    "mean_tool_calls": 2.85,
+    "mean_turns": 3.85,
+    "truncated_rate": 0.15
+  }
+}
+Artifacts saved to: outputs\eval_cross\molopt-rl-ppo-on-shipped-test

@@ -1,0 +1,38 @@
+[
+  {
+    "step": 5,
+    "kind": "state",
+    "name": "v1-state-step5",
+    "path": "trio://run_9ckjcgbsthfw/weights/v1-state-step5"
+  },
+  {
+    "step": 10,
+    "kind": "sampler",
+    "name": "v1-step10",
+    "path": "trio://run_9ckjcgbsthfw/sampler_weights/v1-step10"
+  },
+  {
+    "step": 10,
+    "kind": "state",
+    "name": "v1-state-step10",
+    "path": "trio://run_9ckjcgbsthfw/weights/v1-state-step10"
+  },
+  {
+    "step": 15,
+    "kind": "state",
+    "name": "v1-state-step15",
+    "path": "trio://run_9ckjcgbsthfw/weights/v1-state-step15"
+  },
+  {
+    "step": 20,
+    "kind": "sampler",
+    "name": "v1",
+    "path": "trio://run_9ckjcgbsthfw/sampler_weights/v1"
+  },
+  {
+    "step": 20,
+    "kind": "state",
+    "name": "v1-state-step20",
+    "path": "trio://run_9ckjcgbsthfw/weights/v1-state-step20"
+  }
+]

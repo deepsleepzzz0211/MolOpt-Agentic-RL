@@ -1,0 +1,28 @@
+{
+  "config_path": "configs\\v1.yaml",
+  "run_name": "molopt-rl-step10",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "model_path": "trio://run_9ckjcgbsthfw/sampler_weights/v1-step10",
+  "mode": "tool-use",
+  "test_data": "data\\v1\\test.jsonl",
+  "best_of_k": 1,
+  "temperature": 0.2,
+  "max_tool_calls": 4,
+  "max_trajectory_tokens": 6144,
+  "pocket_feedback": false,
+  "unique_test_scaffolds": 30,
+  "metrics": {
+    "num_tasks": 40.0,
+    "mean_reward": 0.017273325,
+    "format_valid_rate": 0.375,
+    "smiles_valid_rate": 0.375,
+    "strict_success_rate": 0.225,
+    "mean_qed": 0.8413666666666667,
+    "mean_delta_qed": 0.3267666666666667,
+    "mean_tanimoto": 0.50752,
+    "mean_sa_score": 2.0654666666666666,
+    "mean_tool_calls": 2.8,
+    "mean_turns": 3.8,
+    "truncated_rate": 0.175
+  }
+}

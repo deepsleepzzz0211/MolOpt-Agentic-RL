@@ -1,0 +1,28 @@
+{
+  "config_path": "configs\\v1.yaml",
+  "run_name": "base-tool-use",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "model_path": null,
+  "mode": "tool-use",
+  "test_data": "data\\v1\\test.jsonl",
+  "best_of_k": 1,
+  "temperature": 0.2,
+  "max_tool_calls": 4,
+  "max_trajectory_tokens": 6144,
+  "pocket_feedback": false,
+  "unique_test_scaffolds": 30,
+  "metrics": {
+    "num_tasks": 40.0,
+    "mean_reward": -0.44311175,
+    "format_valid_rate": 0.05,
+    "smiles_valid_rate": 0.05,
+    "strict_success_rate": 0.0,
+    "mean_qed": 0.8717,
+    "mean_delta_qed": 0.36185,
+    "mean_tanimoto": 0.4488,
+    "mean_sa_score": 3.0633,
+    "mean_tool_calls": 3.6,
+    "mean_turns": 4.6,
+    "truncated_rate": 0.775
+  }
+}
